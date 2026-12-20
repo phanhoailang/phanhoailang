@@ -1,6 +1,6 @@
-<img src="./assets/core.svg" width="100%" alt="Phan Hoài Lăng · AI Engineering · Đà Nẵng, Vietnam">
+<img src="./assets/core.svg" width="100%" alt="Phan Hoai Lang · AI Engineering · Đà Nẵng, Vietnam">
 
-I'm **Lăng**, an AI Engineering student in Đà Nẵng, Vietnam. I build AI agents for education. My favorite problem so far is turning a teacher’s source material into a lesson plan, a quiz, and slides that all teach the same idea.
+I'm **Lang**, an AI Engineering student in Đà Nẵng, Vietnam. I build AI agents for education. My favorite problem so far is turning a teacher’s source material into a lesson plan, a quiz, and slides that all teach the same idea.
 
 ## `01`  Skill modules
 
