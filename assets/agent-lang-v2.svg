@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350">
+<title>Phan Hoai Lang • AI Engineering • Danang Downtown</title>
+<defs>
+<radialGradient id="bg" cx=".78" cy=".45" r=".68"><stop stop-color="#064e77"/><stop offset=".44" stop-color="#081d38"/><stop offset="1" stop-color="#050b18"/></radialGradient>
+<linearGradient id="shell" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#72eaff"/><stop offset=".21" stop-color="white"/><stop offset=".53" stop-color="#d6eafa"/><stop offset=".85" stop-color="#7398c7"/><stop offset="1" stop-color="#254573"/></linearGradient>
+<linearGradient id="glass" x2=".25" y2="1"><stop stop-color="#306484"/><stop offset=".33" stop-color="#0c243e"/><stop offset=".72" stop-color="#010c1c"/><stop offset="1" stop-color="#08364e"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" stroke="#65acff" stroke-opacity=".08" fill="none"/></pattern>
+<filter id="light" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>
+text{font:15px Menlo,monospace;letter-spacing:2px;fill:#82eeff}
+@keyframes hover{50%{transform:translateY(-8px)}}@keyframes blink{0%,44%,49%,100%{transform:scaleY(1)}46%{transform:scaleY(.09)}}@keyframes pulse{50%{opacity:.25}}@keyframes flow{to{stroke-dashoffset:-120}}
+@media(prefers-reduced-motion:no-preference){.bot{animation:hover 4s ease-in-out infinite}.eyes{animation:blink 4.8s infinite}.led{animation:pulse 2s infinite}.flow{animation:flow 3s linear infinite}}
+</style>
+<path id="circuit" d="M585 104H654L690 68H779M901 119H954L991 82H1035M927 224H986L1014 252H1048M606 283H674L708 249H790"/>
+</defs>
+<rect width="1080" height="350" rx="17" fill="url(#bg)"/><rect width="1080" height="350" rx="17" fill="url(#grid)"/>
+<g stroke="#52dfff" fill="none">
+<path d="M22 52V22H52M1028 22H1058V52M22 298V328H52M1028 328H1058V298" stroke-width="2"/>
+<use href="#circuit" opacity=".32"/><use href="#circuit" stroke-dasharray="10 110" class="flow"/>
+<path d="M608 51h10m-5 -5v10M1004 177h12m-6 -6v12M731 306h10m-5 -5v10M955 301h10m-5 -5v10" stroke-width="2"/>
+</g>
+<circle cx="66" cy="64" r="5" fill="#5affa8" filter="url(#light)" class="led"/>
+<text x="84" y="70">ONLINE  //  LANG.OS  v2.0</text>
+<text x="55" y="166" style="font:700 66px Arial,sans-serif;letter-spacing:-2px;fill:#f1faff">Phan Hoai Lang</text>
+<text x="60" y="212" style="font-size:21px;letter-spacing:3px">AI ENGINEERING  /  Danang Downtown</text>
+<path d="M60 250H468L480 262H560" fill="none" stroke="#266789"/><path d="M60 250H130" stroke="#62faff" stroke-width="3"/>
+<text x="60" y="299" style="fill:#ffb870">&gt;_</text><text x="98" y="299" style="fill:#bad5f4;letter-spacing:1px;font-size:17px">Agent initialized. Hello, human.</text>
+<rect x="463" y="284" width="9" height="17" fill="#60efff" class="led"/>
+<ellipse cx="835" cy="326" rx="59" ry="4" fill="#10bfff" opacity=".37" filter="url(#light)"/>
+<g class="bot">
+<g stroke="#54faff" fill="none" opacity=".55"><path d="M814 284l12 28m26 -28l-10 28m-8 -22v30" class="led" filter="url(#light)"/></g>
+<path d="M768 218Q770 180 824 184Q912 181 902 226L875 279Q865 299 826 297Q795 295 787 274Z" fill="#0a1c33" stroke="#39d8ff" stroke-width="2"/>
+<path d="M774 210Q822 188 892 211L868 276Q858 291 821 286Q798 284 793 271Z" fill="url(#shell)"/>
+<path d="M785 208Q832 243 886 214" fill="none" stroke="#506484" stroke-width="7"/>
+<path d="M801 235h50l-10 31h-29Z" fill="#102942" stroke="white"/>
+<path d="M814 256l11 -14 11 14m-15 0h8" fill="none" stroke="#63ffff" stroke-width="3" filter="url(#light)"/>
+<g transform="rotate(-6 833 139)">
+<path d="M892 85l16 -39" stroke="#98d5ec" stroke-width="6"/>
+<circle cx="909" cy="42" r="8" fill="#ffac53" filter="url(#light)"/>
+<rect x="711" y="107" width="43" height="66" rx="20" fill="#528bb4" stroke="#61eaff" stroke-width="3"/>
+<path d="M726 131Q726 62 797 57L856 56Q935 57 939 128L936 163Q931 218 848 218H803Q736 214 729 167Z" fill="url(#shell)" stroke="#a3f4ff" stroke-width="2"/>
+<path d="M746 95Q772 61 845 65" stroke="#fff" opacity=".9" stroke-width="4" fill="none"/>
+<path d="M868 60L880 76L904 89L913 110" stroke="#5f82a6" fill="none"/>
+<rect x="906" y="109" width="45" height="74" rx="21" fill="#102b49" stroke="#93ddff" stroke-width="3"/>
+<rect x="919" y="114" width="33" height="62" rx="16" fill="url(#shell)"/><rect x="930" y="126" width="12" height="38" rx="6" fill="#163f60"/><path d="M936 134v22" stroke="#69ffff" stroke-width="4" filter="url(#light)"/>
+<path d="M739 139Q739 92 791 90H848Q901 91 898 141Q896 199 830 201H805Q740 201 739 139Z" fill="url(#glass)" stroke="#345475" stroke-width="5"/>
+<path d="M745 136Q745 97 788 96H847Q879 96 888 118" fill="none" stroke="#8deaff" stroke-width="2"/>
+<path d="M756 126Q765 102 793 102H844L819 118Z" fill="white" opacity=".09"/>
+<g transform="translate(811 143)" fill="#76ffff" filter="url(#light)"><g class="eyes"><rect x="-46" y="-18" width="18" height="36" rx="9"/><rect x="27" y="-18" width="18" height="36" rx="9"/></g></g>
+<path d="M801 168q11 12 23 0" fill="none" stroke="#7affff" stroke-width="4" stroke-linecap="round"/>
+<path d="M762 166h13m76 0h13" stroke="#ffb164" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g transform="rotate(-9 930 248)"><rect x="904" y="208" width="47" height="78" rx="23" fill="url(#shell)" stroke="#a7edff"/><path d="M907 250Q930 262 948 250" fill="none" stroke="#395587" stroke-width="3"/><rect x="934" y="226" width="6" height="18" rx="3" fill="#19395a"/></g>
+<path d="M754 219Q765 237 744 252Q717 269 690 247L677 235Q669 218 687 218L717 224Q745 202 754 219" fill="url(#shell)" stroke="#b3faff" stroke-width="2"/>
+<path d="M723 222q-11 10 -5 31" fill="none" stroke="#41638a" stroke-width="3"/>
+<path d="M652 192L696 223L729 192Z" fill="#3cfcff" opacity=".21"/>
+<g transform="rotate(-5 688 164)"><rect x="637" y="131" width="101" height="66" rx="10" fill="#07243c" stroke="#4cefff" stroke-width="2"/><path d="M638 148h98" stroke="#24759b"/><circle cx="649" cy="140" r="3" fill="#ffb864"/><circle cx="659" cy="140" r="3" fill="#4cfaff"/>
+<path d="M674 162l-10 10 10 10m27 -20 10 10 -10 10m-9 -24 -9 27" fill="none" stroke="#73ffff" stroke-width="4" stroke-linejoin="round" filter="url(#light)"/></g>
+</g></svg>
