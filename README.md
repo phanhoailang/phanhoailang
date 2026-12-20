@@ -6,10 +6,10 @@ I'm **Lăng**, an AI Engineering student in Đà Nẵng, Vietnam. I build AI age
 
 | Module | Tools & techniques |
 | :--- | :--- |
-| **AI agents** | Python · LangGraph · Multi-step generation |
-| **Data & ML** | Jupyter Notebook · SQL · Recommendation systems |
-| **Web** | JavaScript · HTML · CSS |
-| **Mobile** | Dart · Flutter |
+| **AI agents** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="24" height="24" align="absmiddle" alt=""> Python · <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langgraph-color.svg" width="24" height="24" align="absmiddle" alt=""> LangGraph · Multi-step generation |
+| **Data & ML** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="24" height="24" align="absmiddle" alt=""> Jupyter Notebook · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azuresqldatabase/azuresqldatabase-original.svg" width="24" height="24" align="absmiddle" alt=""> SQL · Recommendation systems |
+| **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="24" height="24" align="absmiddle" alt=""> JavaScript · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="24" height="24" align="absmiddle" alt=""> HTML · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="24" height="24" align="absmiddle" alt=""> CSS |
+| **Mobile** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dart/dart-original.svg" width="24" height="24" align="absmiddle" alt=""> Dart · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="24" height="24" align="absmiddle" alt=""> Flutter |
 
 ## `02`  Project archive
 
