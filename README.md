@@ -1,4 +1,4 @@
-<img src="./assets/core.svg" width="100%" alt="Phan Hoai Lang · AI Engineering · Danang Downtown, Vietnam">
+<img src="./assets/danang-downtown.svg" width="100%" alt="Phan Hoai Lang · AI Engineering · Danang Downtown, Vietnam">
 
 I'm **Lang**, an AI Engineering student in Danang Downtown, Vietnam. I build AI agents for education. My favorite problem so far is turning a teacher’s source material into a lesson plan, a quiz, and slides that all teach the same idea.
 
