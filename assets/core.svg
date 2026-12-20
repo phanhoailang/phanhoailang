@@ -481,7 +481,7 @@
 </g><circle r="11" fill="white" class="blink"/></g>
 <circle cx="66" cy="64" r="5" fill="#5affa8" class="blink"/>
 <text x="84" y="70">ONLINE  //  LANG.OS  v1.0</text>
-<text x="55" y="166" style="font:700 66px Arial,sans-serif;letter-spacing:-2px;fill:#f1faff">Phan Hoài Lăng</text>
+<text x="55" y="166" style="font:700 66px Arial,sans-serif;letter-spacing:-2px;fill:#f1faff">Phan Hoai Lang</text>
 <text x="60" y="212" style="font-size:21px;letter-spacing:3px">AI ENGINEERING  /  ĐÀ NẴNG</text>
 <path d="M60 250H468L480 262H560" fill="none" stroke="#266789"/>
 <path d="M60 250H130" stroke="#62faff" stroke-width="3"/>
